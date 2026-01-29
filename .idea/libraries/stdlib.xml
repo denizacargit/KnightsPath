@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="stdlib">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/stdlib.jar" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="file://$PROJECT_DIR$/stdlib.jar" />
+    </SOURCES>
+    <jarDirectory url="file://$PROJECT_DIR$/stdlib.jar" recursive="false" />
+    <jarDirectory url="file://$PROJECT_DIR$/stdlib.jar" recursive="false" type="SOURCES" />
+  </library>
+</component>
